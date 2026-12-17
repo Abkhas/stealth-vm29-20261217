@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EVERY LAMP BETRAYS YOU — a lamp-and-shadow stealth game</title>
+<style>
+  body { margin: 0; background: #0b2233; display: grid;
+    place-items: center; min-height: 100vh; }
+  canvas { width: min(100vw, 1024px); height: auto;
+    box-shadow: 0 12px 48px rgba(0,0,0,.55); }
+  p { color: #f4ead2; font-family: Georgia, serif;
+    text-align: center; margin: 10px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1024" height="640"></canvas>
+<p>WASD / arrows move · Shift sprint · 1–6 priced lamp tools ·
+A keeper almanac · R retry · click to step. Amber floor means
+seen; indigo shadow is safe; orange cones are keeper eyes.</p>
+<script type="module" src="play-every-lamp-betrays-you.js"></script>
+</body>
+</html>
